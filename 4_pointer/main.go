@@ -15,4 +15,5 @@ func main() {
 	namePtr := &name
 	fmt.Println(namePtr)
 	fmt.Println(*namePtr)
+	
 }
